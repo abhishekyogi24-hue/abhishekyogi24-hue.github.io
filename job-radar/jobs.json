@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:15:24.674Z",
+  "generatedAt": "2026-12-29T09:56:39.464Z",
   "source": "github-action",
   "jobs": [
     {
@@ -11,28 +11,12 @@
       "workplace": "remote",
       "days": 1,
       "new24": false,
-      "posted": "1d ago",
+      "posted": "2d ago",
       "dt": "2026-12-27",
       "verified": true,
       "note": "India (Remote)",
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/sr-product-manager-reputation-management-at-highlevel-4480042891"
-    },
-    {
-      "title": "Principal Forward Deployed Product Manager",
-      "company": "Atlassian",
-      "sen": "Lead",
-      "ai": false,
-      "region": "india",
-      "workplace": "remote",
-      "days": 1,
-      "new24": false,
-      "posted": "6d ago",
-      "dt": "2026-12-22",
-      "verified": true,
-      "note": "India (Remote)",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/principal-forward-deployed-product-manager-at-atlassian-4503140394"
     }
   ]
 }
